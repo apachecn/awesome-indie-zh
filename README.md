@@ -114,6 +114,7 @@
 *   [NODESK](https://nodesk.co/) - A curated collection of resources for the digital nomad, remote worker and traveling professional.
 *   [中国远程工作资料大全](https://github.com/greatghoul/remote-working) - 另一个 Github Awesome List
 *   [自学 Python 之后如果不去公司上班，自己一个人可以通过此技能挣什么钱？（@小猪）](docs/自学%20Python%20之后如果不去公司上班，自己一个人可以通过此技能挣什么钱？.md)
+*   [ChinaAbroadGuide](https://chinaabroadguide.com/) - 面向海外旅行者与数字游民的中国签证、移动支付、eSIM 与出行实用指南
 
 ## 短篇
 
