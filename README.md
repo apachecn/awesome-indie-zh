@@ -116,6 +116,7 @@
 *   [自学 Python 之后如果不去公司上班，自己一个人可以通过此技能挣什么钱？（@小猪）](docs/自学%20Python%20之后如果不去公司上班，自己一个人可以通过此技能挣什么钱？.md)
 
 ## 短篇
+- [Image to Excel — Image to Text](https://imagetoexcel.io/image-to-text) - Free AI Image to Text & table OCR tool for extracting clean text and structured spreadsheets from screenshots and scanned documents.
 
 +   [资本主义个人反抗指南（一）：街区，社区与空间马克思主义](https://www.douban.com/note/573801896/)
 +   [资本主义个人反抗指南（二）：没有断舍离的二十一世纪消费主义](https://www.douban.com/note/577724310/)
