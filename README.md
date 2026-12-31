@@ -28,6 +28,7 @@
 *   [实现网](http://shixian.com/)
 *   [云沃客](https://www.clouderwork.com/)
 *   [自由驿站](https://ziyouyizhan.com/)
+- [SwipeClean](https://neocortexai.in/swipeclean) - Privacy-first iOS photo roll cleaner with swipe gestures and 100% on-device duplicate/blur detection.
 
 ## 综合类众包平台
 
