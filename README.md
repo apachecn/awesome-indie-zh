@@ -113,6 +113,7 @@
 *   [Awesome Remote Job](https://github.com/lukasz-madon/awesome-remote-job) - A curated list of awesome remote jobs and resources.
 *   [NODESK](https://nodesk.co/) - A curated collection of resources for the digital nomad, remote worker and traveling professional.
 *   [中国远程工作资料大全](https://github.com/greatghoul/remote-working) - 另一个 Github Awesome List
+*   [WareRushAI](https://warerushai.com/zh/vs/baselinker) - 面向独立电商与跨境卖家的全渠道库存同步、订单管理与物流打单平台（BaseLinker 替代方案，支持 18 种语言与 MCP 接入）。
 *   [自学 Python 之后如果不去公司上班，自己一个人可以通过此技能挣什么钱？（@小猪）](docs/自学%20Python%20之后如果不去公司上班，自己一个人可以通过此技能挣什么钱？.md)
 
 ## 短篇
